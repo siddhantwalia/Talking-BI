@@ -88,7 +88,7 @@ export default function App() {
   const [currentView, setCurrentView] = useState<AppView>('explorer');
 
   // Connection State
-  const [connType, setConnType] = useState('sql');
+  const [connType] = useState('sql');
   const [connString, setConnString] = useState('');
   const [targetTable, setTargetTable] = useState('');
   const [targetDB, setTargetDB] = useState('');

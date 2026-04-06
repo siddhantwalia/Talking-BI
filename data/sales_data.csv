@@ -1,0 +1,51 @@
+OrderID,OrderDate,Region,Category,Product,Sales,Quantity,Profit,CustomerSegment
+101,2024-01-05,West,Electronics,Smartphones,12000,5,2400,Corporate
+102,2024-01-07,East,Furniture,Office Chairs,4500,10,950,Home Office
+103,2024-01-12,South,Office Supplies,Binders,800,20,150,Consumer
+104,2024-01-15,Central,Technology,Laptops,25000,3,4500,Corporate
+105,2024-01-18,West,Electronics,Webcams,3200,8,640,Home Office
+106,2024-01-20,East,Furniture,Desks,8500,4,1200,Corporate
+107,2024-01-22,South,Office Supplies,Paper,500,50,120,Consumer
+108,2024-01-25,Central,Technology,Monitors,12000,12,2400,Corporate
+109,2024-02-02,West,Electronics,Headphones,5400,15,1080,Consumer
+110,2024-02-05,East,Furniture,Bookshelves,9200,3,1500,Home Office
+111,2024-02-08,South,Office Supplies,Pens,300,100,50,Consumer
+112,2024-02-12,Central,Technology,Printers,15000,5,3000,Corporate
+113,2024-02-15,West,Electronics,Smartwatches,7500,10,1500,Consumer
+114,2024-02-18,East,Furniture,Sofas,18000,2,2500,Corporate
+115,2024-02-22,South,Office Supplies,Envelopes,400,80,80,Home Office
+116,2024-02-25,Central,Technology,Servers,45000,2,9000,Corporate
+117,2024-03-02,West,Electronics,Tablets,9000,6,1800,Consumer
+118,2024-03-05,East,Furniture,Lamps,2800,12,560,Home Office
+119,2024-03-08,South,Office Supplies,Markers,600,40,120,Consumer
+120,2024-03-12,Central,Technology,Networking Gear,8500,8,1700,Corporate
+121,2024-03-15,West,Electronics,Keyboards,2200,10,440,Home Office
+122,2024-03-18,East,Furniture,Tables,11500,3,1800,Corporate
+123,2024-03-22,South,Office Supplies,Staplers,450,25,90,Consumer
+124,2024-03-25,Central,Technology,Storage,14000,10,2800,Corporate
+125,2024-04-02,West,Electronics,Cameras,22000,4,4400,Home Office
+126,2024-04-05,East,Furniture,Wardrobes,16500,2,2200,Corporate
+127,2024-04-08,South,Office Supplies,Paper Clips,150,150,30,Consumer
+128,2024-04-12,Central,Technology,Software,35000,1,12000,Corporate
+129,2024-04-15,West,Electronics,Speakers,6800,12,1400,Consumer
+130,2024-04-18,East,Furniture,Cabinets,9800,5,1600,Home Office
+131,2024-04-22,South,Office Supplies,Tapes,350,30,70,Consumer
+132,2024-04-25,Central,Technology,Accessories,4200,25,840,Corporate
+133,2024-05-02,West,Electronics,Drones,45000,2,9000,Corporate
+134,2024-05-05,East,Furniture,Ottomans,3200,8,640,Home Office
+135,2024-05-08,South,Office Supplies,Labels,250,100,50,Consumer
+136,2024-05-12,Central,Technology,Workstations,55000,3,11000,Corporate
+137,2024-05-15,West,Electronics,Gaming Consoles,18000,5,3600,Consumer
+138,2024-05-18,East,Furniture,Rugs,6500,10,1300,Home Office
+139,2024-05-22,South,Office Supplies,Glue,200,40,40,Consumer
+140,2024-05-25,Central,Technology,Projectors,14500,5,2900,Corporate
+141,2024-06-02,West,Electronics,VR Headsets,28000,4,5600,Home Office
+142,2024-06-05,East,Furniture,Curtains,4800,15,960,Corporate
+143,2024-06-08,South,Office Supplies,Folders,900,60,180,Consumer
+144,2024-06-12,Central,Technology,Cloud Services,65000,1,25000,Corporate
+145,2024-06-15,West,Electronics,Smart TVs,42000,3,8400,Home Office
+146,2024-06-18,East,Furniture,Bar Stools,3800,12,760,Home Office
+147,2024-06-22,South,Office Supplies,Rulers,150,50,30,Consumer
+148,2024-06-25,Central,Technology,Cybersecurity,75000,1,30000,Corporate
+149,2024-07-02,West,Electronics,Microphones,4500,10,900,Consumer
+150,2024-07-05,East,Furniture,Clocks,1800,20,360,Home Office

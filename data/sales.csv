@@ -1,0 +1,16 @@
+Date,Region,Product,Sales,Units
+2025-01-01,North,Laptop,1200,1
+2025-01-02,South,Phone,800,2
+2025-01-03,East,Tablet,600,1
+2025-01-04,West,Laptop,1200,1
+2025-01-05,North,Phone,800,2
+2025-02-01,South,Tablet,600,1
+2025-02-02,East,Laptop,2400,2
+2025-02-03,West,Phone,1600,4
+2025-02-04,North,Tablet,1200,2
+2025-02-05,South,Laptop,1200,1
+2025-03-01,East,Phone,800,2
+2025-03-02,West,Tablet,600,1
+2025-03-03,North,Laptop,1200,1
+2025-03-04,South,Phone,800,2
+2025-03-05,East,Tablet,600,1

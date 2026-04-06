@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Frontend (deployed to Vercel separately)
+frontend/
+
+# Node.js
+node_modules/
+
+# Git
+.git/
+.gitignore
+
+# OS Files
+.DS_Store
+Thumbs.db
